@@ -1,0 +1,110 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Dark green academia aesthetic */
+  background: linear-gradient(135deg, #0b1f14, #123524, #0a1510);
+  color: #e8f5e9;
+}
+
+/* Main Card */
+.card {
+  width: 90%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+
+  text-align: center;
+}
+
+/* Title */
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #b8f2c8;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 14px;
+  margin: 10px 0 25px;
+  color: #a8cbb0;
+}
+
+/* Upload Box */
+.upload-box {
+  margin-bottom: 20px;
+}
+
+input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+
+  background: #0f2a1b;
+  color: #d1e7d6;
+
+  border: 1px solid #2d5a3d;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+
+  background: #1f6f43;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #2aa85f;
+  transform: translateY(-2px);
+}
+
+/* Result Box */
+.result-box {
+  margin-top: 25px;
+  padding: 15px;
+  border-radius: 12px;
+
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#result {
+  font-size: 18px;
+  color: #d6ffe3;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .card {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}

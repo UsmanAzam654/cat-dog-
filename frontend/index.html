@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cat vs Dog Classifier</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="card">
+
+      <h1>🐾 Usman AI</h1>
+      <p class="subtitle">Upload an image to detect Cat or Dog</p>
+
+      <div class="upload-box">
+        <input type="file" id="imageInput" accept="image/*">
+      </div>
+
+      <button onclick="uploadImage()">Predict</button>
+
+      <div class="result-box">
+        <h2 id="result">Result will appear here</h2>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
